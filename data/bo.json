@@ -16,14 +16,6 @@
     "source": "https://jooble.org/jdp/-8959577770175525090"
   },
   {
-    "title": "Representante Virtual de Ventas",
-    "company": "Stratford Davis",
-    "city": "Raleigh, NC",
-    "type": "remoto",
-    "whatsapp_link": "",
-    "source": "https://jooble.org/jdp/507568288361132553"
-  },
-  {
     "title": "Outside Sales Representative/Representante de Ventas",
     "company": "Apollotek International Inc",
     "city": "Katy, TX",
@@ -32,20 +24,28 @@
     "source": "https://jooble.org/jdp/8368642129401816016"
   },
   {
-    "title": "Consultor de Ventas de Automóviles",
-    "company": "Easterns Automotive Group",
-    "city": "Sterling, VA",
-    "type": "",
+    "title": "Representante Virtual de Ventas",
+    "company": "Stratford Davis",
+    "city": "Raleigh, NC",
+    "type": "remoto",
     "whatsapp_link": "",
-    "source": "https://jooble.org/jdp/689164962658587289"
+    "source": "https://jooble.org/jdp/507568288361132553"
   },
   {
     "title": "Consultor de Ventas",
     "company": "TCC, Verizon Authorized Retailer",
-    "city": "East Brunswick, NJ",
+    "city": "Jackson, NJ",
     "type": "",
     "whatsapp_link": "",
-    "source": "https://jooble.org/jdp/-3018830331477645041"
+    "source": "https://jooble.org/jdp/6119586168030018824"
+  },
+  {
+    "title": "Consultor de Ventas de Automóviles",
+    "company": "Easterns Automotive Group",
+    "city": "Rosedale, MD",
+    "type": "",
+    "whatsapp_link": "",
+    "source": "https://jooble.org/jdp/2362838491768914217"
   },
   {
     "title": "Agente de Ventas B2B",
@@ -80,6 +80,14 @@
     "source": "https://jooble.org/jdp/7863821066976067812"
   },
   {
+    "title": "Especialista en Ventas Digitales y Experiencia del Cliente",
+    "company": "Easterns Automotive Group",
+    "city": "Sterling, VA",
+    "type": "",
+    "whatsapp_link": "",
+    "source": "https://jooble.org/jdp/-9101144378970246145"
+  },
+  {
     "title": "Content Writer",
     "company": "Veeva Systems",
     "city": "San Francisco, CA",
@@ -96,12 +104,12 @@
     "source": "https://jooble.org/jdp/-727877168230394817"
   },
   {
-    "title": "Remote Content Writer Growth & Strategy",
-    "company": "Wing Assistant",
-    "city": "Raleigh, NC",
-    "type": "remoto",
+    "title": "Content Writer",
+    "company": "Fortray Global Services",
+    "city": "United States",
+    "type": "",
     "whatsapp_link": "",
-    "source": "https://jooble.org/jdp/2256549576250683850"
+    "source": "https://jooble.org/jdp/1857608918845378208"
   },
   {
     "title": "Remote Marketing Copywriter Intern: LEGO & Hobby Content",
@@ -112,20 +120,12 @@
     "source": "https://jooble.org/jdp/2420596183960294126"
   },
   {
-    "title": "Content Writer",
-    "company": "Fortray Global Services",
-    "city": "United States",
-    "type": "",
+    "title": "Remote Content Writer Growth & Strategy",
+    "company": "Wing Assistant",
+    "city": "Raleigh, NC",
+    "type": "remoto",
     "whatsapp_link": "",
-    "source": "https://jooble.org/jdp/1857608918845378208"
-  },
-  {
-    "title": "Senior Growth Copywriter",
-    "company": "Virtual Vocations Inc",
-    "city": "United States",
-    "type": "",
-    "whatsapp_link": "",
-    "source": "https://jooble.org/jdp/748668980285505023"
+    "source": "https://jooble.org/jdp/2256549576250683850"
   },
   {
     "title": "Senior Content Writer",
@@ -136,36 +136,20 @@
     "source": "https://jooble.org/jdp/-770845340317981385"
   },
   {
-    "title": "Freelance Copywriting Consultant",
-    "company": "Virtual Vocations Inc",
-    "city": "United States",
-    "type": "",
-    "whatsapp_link": "",
-    "source": "https://jooble.org/jdp/-6841595511386920938"
-  },
-  {
-    "title": "Content Writer (US)",
-    "company": "Wing Assistant",
-    "city": "Raleigh, NC",
-    "type": "",
-    "whatsapp_link": "",
-    "source": "https://jooble.org/jdp/7682525399444766316"
-  },
-  {
-    "title": "Books Content Writer",
-    "company": "Virtual Vocations Inc",
-    "city": "United States",
-    "type": "remoto",
-    "whatsapp_link": "",
-    "source": "https://jooble.org/jdp/-7939450669330341627"
-  },
-  {
     "title": "Direct Response Marketing Copywriter",
     "company": "Virtual Vocations Inc",
     "city": "United States",
     "type": "remoto",
     "whatsapp_link": "",
     "source": "https://jooble.org/jdp/1039875872587038944"
+  },
+  {
+    "title": "Freelance Copywriting Consultant",
+    "company": "Virtual Vocations Inc",
+    "city": "United States",
+    "type": "",
+    "whatsapp_link": "",
+    "source": "https://jooble.org/jdp/-6841595511386920938"
   },
   {
     "title": "Remote Content Writer",
@@ -176,12 +160,60 @@
     "source": "https://jooble.org/jdp/-5847340002451848250"
   },
   {
+    "title": "Books Content Writer",
+    "company": "Virtual Vocations Inc",
+    "city": "United States",
+    "type": "remoto",
+    "whatsapp_link": "",
+    "source": "https://jooble.org/jdp/-7939450669330341627"
+  },
+  {
+    "title": "Content Writer (US)",
+    "company": "Wing Assistant",
+    "city": "Raleigh, NC",
+    "type": "",
+    "whatsapp_link": "",
+    "source": "https://jooble.org/jdp/7682525399444766316"
+  },
+  {
+    "title": "Senior Growth Copywriter",
+    "company": "Virtual Vocations Inc",
+    "city": "United States",
+    "type": "",
+    "whatsapp_link": "",
+    "source": "https://jooble.org/jdp/748668980285505023"
+  },
+  {
     "title": "Growth Copywriter",
     "company": "Virtual Vocations Inc",
     "city": "United States",
     "type": "remoto",
     "whatsapp_link": "",
     "source": "https://jooble.org/jdp/-3544235303818771160"
+  },
+  {
+    "title": "Senior Copywriter",
+    "company": "Virtual Vocations Inc",
+    "city": "United States",
+    "type": "remoto",
+    "whatsapp_link": "",
+    "source": "https://jooble.org/jdp/6171867334845517594"
+  },
+  {
+    "title": "Content Writer",
+    "company": "UpGuard",
+    "city": "Mountain View, CA",
+    "type": "",
+    "whatsapp_link": "",
+    "source": "https://jooble.org/jdp/-8814279912223440999"
+  },
+  {
+    "title": "REPRESENTANTE DE VENTAS ZONA MIAMI",
+    "company": "LANDERS USA INC",
+    "city": "Miami, FL",
+    "type": "",
+    "whatsapp_link": "",
+    "source": "https://jooble.org/jdp/9000130467384473477"
   },
   {
     "title": "Senior Brand Copywriter",
@@ -206,37 +238,5 @@
     "type": "remoto",
     "whatsapp_link": "",
     "source": "https://jooble.org/jdp/8395280397558520058"
-  },
-  {
-    "title": "Senior Copywriter",
-    "company": "Virtual Vocations Inc",
-    "city": "United States",
-    "type": "remoto",
-    "whatsapp_link": "",
-    "source": "https://jooble.org/jdp/6171867334845517594"
-  },
-  {
-    "title": "Content Writer",
-    "company": "UpGuard",
-    "city": "Mountain View, CA",
-    "type": "",
-    "whatsapp_link": "",
-    "source": "https://jooble.org/jdp/-8814279912223440999"
-  },
-  {
-    "title": "Content Writer",
-    "company": "Virtual Vocations Inc",
-    "city": "United States",
-    "type": "remoto",
-    "whatsapp_link": "",
-    "source": "https://jooble.org/jdp/6112029216743659077"
-  },
-  {
-    "title": "Digital Copywriter",
-    "company": "Virtual Vocations Inc",
-    "city": "United States",
-    "type": "remoto",
-    "whatsapp_link": "",
-    "source": "https://jooble.org/jdp/-377938502681837038"
   }
 ]
